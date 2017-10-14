@@ -1,4 +1,4 @@
 
 
 
-Welcome to the ho wiki!
+欢迎来到ho wiki!
